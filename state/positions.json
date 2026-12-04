@@ -1,60 +1,24 @@
 [
   {
-    "id": "XAUUSD-20261204T065723-SELL",
-    "symbol": "XAUUSD",
-    "direction": "SELL",
-    "order_type": "limit",
-    "entry": 3647.775,
-    "sl": 3650.275,
-    "tps": [
-      3640.275,
-      3635.275,
-      3627.775
-    ],
-    "rr": [
-      3.0,
-      5.0,
-      8.0
-    ],
-    "status": "active",
-    "opened_at": "2026-12-04T06:57:23.117435+00:00",
-    "filled_at": "2026-12-04T15:49:09.921177+00:00",
-    "closed_at": null,
-    "tp_hit": [
-      false,
-      false,
-      false
-    ],
-    "result": null,
-    "context": {
-      "focus": -0.578,
-      "guard": -0.411,
-      "adx": 54.3,
-      "order_type": "limit",
-      "hour_wib": 13,
-      "near_news": false
-    }
-  },
-  {
-    "id": "XAUUSD-20261204T154912-BUY",
+    "id": "XAUUSD-20261204T225634-BUY",
     "symbol": "XAUUSD",
     "direction": "BUY",
-    "order_type": "market",
-    "entry": 3735.945,
-    "sl": 3733.445,
+    "order_type": "limit",
+    "entry": 3793.79,
+    "sl": 3791.29,
     "tps": [
-      3743.445,
-      3748.445,
-      3755.945
+      3801.29,
+      3806.29,
+      3813.79
     ],
     "rr": [
       3.0,
       5.0,
       8.0
     ],
-    "status": "active",
-    "opened_at": "2026-12-04T15:49:12.067458+00:00",
-    "filled_at": "2026-12-04T15:49:12.067465+00:00",
+    "status": "pending",
+    "opened_at": "2026-12-04T22:56:34.558649+00:00",
+    "filled_at": null,
     "closed_at": null,
     "tp_hit": [
       false,
@@ -63,11 +27,11 @@
     ],
     "result": null,
     "context": {
-      "focus": 0.67,
-      "guard": 0.62,
-      "adx": 39.7,
-      "order_type": "market",
-      "hour_wib": 22,
+      "focus": 0.587,
+      "guard": 0.543,
+      "adx": 32.4,
+      "order_type": "limit",
+      "hour_wib": 5,
       "near_news": false
     }
   },
