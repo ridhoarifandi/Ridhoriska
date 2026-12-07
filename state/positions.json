@@ -1,15 +1,15 @@
 [
   {
-    "id": "XAUUSD-20261204T225634-BUY",
+    "id": "XAUUSD-20261207T203848-BUY",
     "symbol": "XAUUSD",
     "direction": "BUY",
     "order_type": "limit",
-    "entry": 3793.79,
-    "sl": 3791.29,
+    "entry": 3776.8999999999996,
+    "sl": 3774.3999999999996,
     "tps": [
-      3801.29,
-      3806.29,
-      3813.79
+      3784.3999999999996,
+      3789.3999999999996,
+      3796.8999999999996
     ],
     "rr": [
       3.0,
@@ -17,7 +17,7 @@
       8.0
     ],
     "status": "pending",
-    "opened_at": "2026-12-04T22:56:34.558649+00:00",
+    "opened_at": "2026-12-07T20:38:48.295107+00:00",
     "filled_at": null,
     "closed_at": null,
     "tp_hit": [
@@ -27,11 +27,11 @@
     ],
     "result": null,
     "context": {
-      "focus": 0.587,
-      "guard": 0.543,
-      "adx": 32.4,
+      "focus": 0.588,
+      "guard": 0.595,
+      "adx": 30.0,
       "order_type": "limit",
-      "hour_wib": 5,
+      "hour_wib": 3,
       "near_news": false
     }
   },
