@@ -16,9 +16,9 @@
       5.0,
       8.0
     ],
-    "status": "pending",
+    "status": "active",
     "opened_at": "2026-12-07T20:38:48.295107+00:00",
-    "filled_at": null,
+    "filled_at": "2026-12-08T04:45:13.275005+00:00",
     "closed_at": null,
     "tp_hit": [
       false,
