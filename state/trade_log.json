@@ -1383,5 +1383,29 @@
       "hour_wib": 3,
       "near_news": false
     }
+  },
+  {
+    "id": "XAUUSD-20261211T075330-BUY",
+    "symbol": "XAUUSD",
+    "direction": "BUY",
+    "order_type": "limit",
+    "result": "expired",
+    "entry": 3695.1499999999996,
+    "sl": 3692.6499999999996,
+    "rr": [
+      3.0,
+      5.0,
+      8.0
+    ],
+    "opened_at": "2026-12-11T07:53:30.888040+00:00",
+    "closed_at": "2026-12-12T07:58:11.428940+00:00",
+    "context": {
+      "focus": 0.603,
+      "guard": -0.305,
+      "adx": 41.6,
+      "order_type": "limit",
+      "hour_wib": 14,
+      "near_news": false
+    }
   }
 ]
