@@ -1431,5 +1431,29 @@
       "hour_wib": 14,
       "near_news": false
     }
+  },
+  {
+    "id": "XAUUSD-20261217T140413-SELL",
+    "symbol": "XAUUSD",
+    "direction": "SELL",
+    "order_type": "limit",
+    "result": "SL",
+    "entry": 3674.3500000000004,
+    "sl": 3676.8500000000004,
+    "rr": [
+      3.0,
+      5.0,
+      8.0
+    ],
+    "opened_at": "2026-12-17T14:04:13.863825+00:00",
+    "closed_at": "2026-12-17T20:12:55.988861+00:00",
+    "context": {
+      "focus": -0.526,
+      "guard": -0.284,
+      "adx": 22.2,
+      "order_type": "limit",
+      "hour_wib": 21,
+      "near_news": false
+    }
   }
 ]
