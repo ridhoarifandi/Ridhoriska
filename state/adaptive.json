@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T20:29:57.727180+00:00",
-  "decided_trades": 28,
+  "updated_at": "2026-12-23T20:59:53.881199+00:00",
+  "decided_trades": 29,
   "recent_winrate": 0.25,
-  "consecutive_sl": 2,
-  "focus_penalty": 0.1,
+  "consecutive_sl": 0,
+  "focus_penalty": 0.05,
   "cooldown_until": null
 }
