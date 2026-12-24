@@ -36,42 +36,6 @@
     }
   },
   {
-    "id": "XAUUSD-20261224T144337-SELL",
-    "symbol": "XAUUSD",
-    "direction": "SELL",
-    "order_type": "limit",
-    "entry": 3633.71,
-    "sl": 3636.21,
-    "tps": [
-      3626.21,
-      3621.21,
-      3613.71
-    ],
-    "rr": [
-      3.0,
-      5.0,
-      8.0
-    ],
-    "status": "active",
-    "opened_at": "2026-12-24T14:43:37.009754+00:00",
-    "filled_at": "2026-12-24T20:30:32.611050+00:00",
-    "closed_at": null,
-    "tp_hit": [
-      false,
-      false,
-      false
-    ],
-    "result": null,
-    "context": {
-      "focus": -0.604,
-      "guard": -0.125,
-      "adx": 22.8,
-      "order_type": "limit",
-      "hour_wib": 21,
-      "near_news": false
-    }
-  },
-  {
     "id": "XAUUSD-20260923T124005-SELL",
     "symbol": "XAUUSD",
     "direction": "SELL",
