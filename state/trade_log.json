@@ -1527,5 +1527,53 @@
       "hour_wib": 3,
       "near_news": false
     }
+  },
+  {
+    "id": "XAUUSD-20261229T154105-SELL",
+    "symbol": "XAUUSD",
+    "direction": "SELL",
+    "order_type": "limit",
+    "result": "expired",
+    "entry": 3562.385,
+    "sl": 3564.885,
+    "rr": [
+      3.0,
+      5.0,
+      8.0
+    ],
+    "opened_at": "2026-12-29T15:41:05.747533+00:00",
+    "closed_at": "2026-12-30T21:11:35.688596+00:00",
+    "context": {
+      "focus": -0.561,
+      "guard": -0.664,
+      "adx": 41.8,
+      "order_type": "limit",
+      "hour_wib": 22,
+      "near_news": false
+    }
+  },
+  {
+    "id": "XAUUSD-20261230T145646-BUY",
+    "symbol": "XAUUSD",
+    "direction": "BUY",
+    "order_type": "market",
+    "result": "SL",
+    "entry": 3555.475,
+    "sl": 3552.975,
+    "rr": [
+      3.0,
+      5.0,
+      8.0
+    ],
+    "opened_at": "2026-12-30T14:56:46.282423+00:00",
+    "closed_at": "2026-12-30T21:11:35.688610+00:00",
+    "context": {
+      "focus": 0.656,
+      "guard": -0.235,
+      "adx": 44.4,
+      "order_type": "market",
+      "hour_wib": 21,
+      "near_news": false
+    }
   }
 ]
